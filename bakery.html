@@ -1,0 +1,775 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hearth &amp; Crumb — Bakery Menu &amp; Online Shop</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d0b354c33083b24d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#973311',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A27',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#8A5100',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA948',
+        'light-on-secondary-container': '#6F4000',
+        'light-tertiary': '#005C7A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00769B',
+        'light-on-tertiary-container': '#E1F3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#241916',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EBD5D0',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FFE9E4',
+        'light-surface-container-high': '#F9E4DE',
+        'light-surface-container-highest': '#F4DED8',
+        'light-on-surface': '#241916',
+        'light-surface-variant': '#FCDCD3',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8B716A',
+        'light-outline-variant': '#DEC0B8',
+        'light-inverse-surface': '#3A2D2A',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB59F',
+        'dark-primary': '#FFB59F',
+        'dark-on-primary': '#5E1600',
+        'dark-primary-container': '#B84A27',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#FFB86E',
+        'dark-on-secondary': '#492900',
+        'dark-secondary-container': '#CC7F20',
+        'dark-on-secondary-container': '#0C0400',
+        'dark-tertiary': '#7DD1FA',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#00769B',
+        'dark-on-tertiary-container': '#E1F3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1B110E',
+        'dark-on-background': '#F4DED8',
+        'dark-surface': '#1B110E',
+        'dark-surface-dim': '#1B110E',
+        'dark-surface-bright': '#443632',
+        'dark-surface-container-lowest': '#160C09',
+        'dark-surface-container-low': '#241916',
+        'dark-surface-container': '#281D1A',
+        'dark-surface-container-high': '#332724',
+        'dark-surface-container-highest': '#3F322E',
+        'dark-on-surface': '#F4DED8',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DEC0B8',
+        'dark-outline': '#A68B83',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#F4DED8',
+        'dark-inverse-on-surface': '#3A2D2A',
+        'dark-inverse-primary': '#A53C1A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Source Sans 3"', 'sans-serif'],
+        'body': ['"Source Sans 3"', 'sans-serif'],
+        'label': ['"Source Sans 3"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-light-surface flex flex-col pb-24 border-x border-light-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Sticky Storefront Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex flex-col">
+        <span class="font-headline text-headline-sm text-light-on-surface leading-none" data-design-text-token="headline-sm">Hearth &amp; Crumb</span>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant mt-0.5 tabular-nums" data-design-text-token="mono-sm">Open today · 7:00 AM – 4:00 PM</span>
+      </div>
+      <div class="flex items-center gap-gutter-sm">
+        <a href="#shop-contact" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">location_on</span>
+          <span class="font-body text-label-sm" data-design-text-token="label-sm">Contact</span>
+        </a>
+        <button id="header-bag-btn" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Open shopping bag" class="relative inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+          <span id="header-bag-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm tabular-nums flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Editorial Hero Banner -->
+    <section class="px-page-margin pt-gutter-lg pb-gutter-md border-b border-light-outline-variant flex flex-col gap-gutter-md">
+      <div class="relative rounded-sm overflow-hidden border border-light-outline-variant bg-light-surface-container">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLKmLHaB2BixA9PoBTSxI0QIJCI7hR8WoGryM37tCfDhnb9igM4mQDA55k1I92r4FR-kO8wXosD7VIzcIFKoJXnMW8_ZskYqneQS9THDynN7xYqdV7CpKY2XS6_Htle_Cxv3JuwPJ-wcioR-0S2tZMcNNfeOjNO6W5PJsHyD7nYjPi28FJCKxBB3_Tno5fF62vjRAJWMaOjyoCF5ljy2IMQfaEMmDqjAoFGkTUe5eUM0W2giCv" alt="Freshly baked country sourdough loaves, espresso, and bottled milk on a linen bakery counter" class="w-full h-44 object-cover" data-stitch-original-src="7a6421c18df7b465===../../images/hero_bakery.jpg">
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-surface text-balance">Morning Bake &amp; Pantry</h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">Order stone-deck loaves, local dairy and plant milks, and roasted coffee for counter pickup.</p>
+      </div>
+    </section>
+
+    <!-- Sticky Category Tabs -->
+    <nav aria-label="Menu categories" class="sticky top-15 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md">
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="w-full">
+        <div role="tablist" aria-label="Bakery menu sections" class="flex items-center gap-gutter-sm overflow-x-auto">
+          <button role="tab" type="button" id="tab-all" data-filter="all" aria-selected="true" tabindex="0" class="menu-tab inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">All</span>
+          </button>
+          <button role="tab" type="button" id="tab-breads" data-filter="breads" aria-selected="false" tabindex="-1" class="menu-tab inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">bakery_dining</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Breads</span>
+          </button>
+          <button role="tab" type="button" id="tab-milks" data-filter="milks" aria-selected="false" tabindex="-1" class="menu-tab inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">local_drink</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Milks</span>
+          </button>
+          <button role="tab" type="button" id="tab-coffee" data-filter="coffee" aria-selected="false" tabindex="-1" class="menu-tab inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">coffee</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Coffee</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Menu Sections -->
+    <main class="flex flex-col gap-section px-page-margin py-gutter-xl">
+
+      <!-- SECTION 1: BREADS -->
+      <section id="section-breads" data-category="breads" class="menu-section flex flex-col gap-gutter-md">
+        <header class="flex items-baseline justify-between border-b border-light-outline-variant pb-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Breads</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">4 loaves</span>
+        </header>
+
+        <div class="grid grid-cols-2 items-stretch gap-gutter-md">
+          <!-- Bread 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="country-sourdough" data-item-name="Country Sourdough" data-item-price="8.50" data-item-unit="850g loaf" class="h-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded-sm bg-light-surface-container overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtL-aCbAb-_KTcQiShrg0mGon4AARfaj2n1aAObnvluRh44yKA6Blug-B69Xo0UEbR9iHDIIS6tPOCn4rcx8x4dGViDvQ9TNkaJMHjL9YyUBU1Pr1OAiIlnX6Ld2LLSMsv80-ROajFdL7T70Y1TUx2qSUdW-XNVIq4o4sFmMvvEDGuVZ5c--iUT5Xifas4M0SYsAwoz0xMdR6JWrW5UpOXKPmK15Z0Q7dF4_Yiaucj-aikpHlCXFDswwM" alt="Country Sourdough loaf dusted with flour" class="w-full h-full object-cover" data-stitch-original-src="2f20ad5dec64f535===../../images/bread_sourdough.jpg">
+              </div>
+              <header class="flex flex-col gap-0.5">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Country Sourdough</h3>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">850g loaf</p>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Blistered crust, 24-hour wild ferment.</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$8.50</span>
+              <div class="item-control" data-item-id="country-sourdough">
+                <button type="button" onclick="updateQty(&#39;country-sourdough&#39;, 1)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Add</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Bread 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="seeded-rye" data-item-name="Seeded Rye Boule" data-item-price="9.00" data-item-unit="800g loaf" class="h-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded-sm bg-light-surface-container overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAB6f8SWXJL2bc58RuI-CN5u6trK8kSHhoVpoSYidh_qcjieZEMd3oC8mT5FOEZIY8h1x4-8Jc5Qy4VvOH5BIbc9eYupgiat24wM1VY3PPBzUQ75TxotfxXxTELSp7SgVAx5RehxtEcyVUm4cSvrNW0Xa63DPm-EgHmLvnWmLMpnbJ75Qxs5j2xuSjMThnvrBAN4HbFSFj-ImR2DcMRZ7NCJR77JfZ-xySCjfGlfGJwZnhYEW5Y5CVktIeB" alt="Seeded Rye Boule with toasted sesame and sunflower seeds" class="w-full h-full object-cover" data-stitch-original-src="2ea5a9f9084e317f===../../images/bread_seeded_rye.jpg">
+              </div>
+              <header class="flex flex-col gap-0.5">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Seeded Rye Boule</h3>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">800g loaf</p>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Toasted sesame, flax, and dark rye.</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$9.00</span>
+              <div class="item-control" data-item-id="seeded-rye">
+                <button type="button" onclick="updateQty(&#39;seeded-rye&#39;, 1)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Add</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Bread 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="brioche-nanterre" data-item-name="Brioche Nanterre" data-item-price="10.50" data-item-unit="600g loaf" class="h-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded-sm bg-light-surface-container overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRQBO2k1xdWb6y9eZtrgEJZuas6MUZshVSnc7v3ypKiqm9WETodhpwRVx4eZg8JXiY8YFGw5o_uotRbIkgb0vu4RS0ZpcrlTNJ_2eG_YRnHyvWJOkj8_Enkixl24dMOYgAmzsWXi_kX1thSXhoaXgSp1H4jZ1aE6Bwr8li_oJOP_Vhzls1aFQqHZ_Guo7OuwMs7JPhQfV92tON825cptqar4gZKNlAi2vLQMdp7hE0o_BDE_Fxb4MM" alt="Golden baked Brioche Nanterre loaf" class="w-full h-full object-cover" data-stitch-original-src="f86b481ed402cdce===../../images/bread_brioche.jpg">
+              </div>
+              <header class="flex flex-col gap-0.5">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Brioche Nanterre</h3>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">600g loaf</p>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Cultured butter crumb, tender pull.</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$10.50</span>
+              <div class="item-control" data-item-id="brioche-nanterre">
+                <button type="button" onclick="updateQty(&#39;brioche-nanterre&#39;, 1)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Add</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Bread 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="rosemary-focaccia" data-item-name="Rosemary Focaccia" data-item-price="7.50" data-item-unit="500g slab" class="h-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded-sm bg-light-surface-container overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOkmlK_c76iNK27Rcz1D2w-vvIBhoRUivyCwN9v0r0VzXjWd3A-l2qqAmjtLVHW0iSYVGjiCbwwJ1es3sRmIZo2v-fkaaWf_wZoDFZCNf83tZL3r_OEMn6Gs5wOcZSKTi4BjVXS5tNwXG-hJAi65rgZb4JCt_BuXJcQ87CqvWrrQnPHRehhNYw3LkW4bxL6V9kLa36UFNqzCaPr9bETfGr3F5A3pc9o_g6-YwZGeixgfruf9S6EAKw5A" alt="Olive oil Rosemary Focaccia with flaky sea salt" class="w-full h-full object-cover" data-stitch-original-src="fff1e3253b31f308===../../images/bread_focaccia.jpg">
+              </div>
+              <header class="flex flex-col gap-0.5">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Rosemary Focaccia</h3>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">500g slab</p>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Cold-pressed olive oil and sea salt.</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$7.50</span>
+              <div class="item-control" data-item-id="rosemary-focaccia">
+                <button type="button" onclick="updateQty(&#39;rosemary-focaccia&#39;, 1)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Add</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 2: MILKS -->
+      <section id="section-milks" data-category="milks" class="menu-section flex flex-col gap-gutter-md">
+        <header class="flex items-baseline justify-between border-b border-light-outline-variant pb-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Milks</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3 bottles</span>
+        </header>
+
+        <div class="grid grid-cols-2 items-stretch gap-gutter-md">
+          <!-- Milk 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="whole-milk" data-item-name="Pasture Whole Milk" data-item-price="5.50" data-item-unit="950ml glass" class="h-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded-sm bg-light-surface-container overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_3oKPBViXgHjNgH61gq_9dYfKxudxBmCw0uyVbFuMSLRk-l-v3s9Pcdaw8-6POWNmf7xHpxD3xT3hp0XDyLFCEkkh1gmNtjiCpmIvVmkhjmWYKe9fG0SJ71foAjYuS68BrbMvQOZ2gE2QTxQ189UAEgPSMyEDmBiLb85zWmdnz0Q_6aZkRgROanjDxY85XkGw8gfsPpoSYobqFCl1MAvoTEZ-koD_Ykf44MtsdUQ05l8V-OE" alt="Glass bottle of fresh pasture whole milk" class="w-full h-full object-cover" data-stitch-original-src="65df17bc97801889===../../images/milk_whole.jpg">
+              </div>
+              <header class="flex flex-col gap-0.5">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Pasture Whole Milk</h3>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">950ml glass</p>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Cream-top local Jersey dairy.</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$5.50</span>
+              <div class="item-control" data-item-id="whole-milk">
+                <button type="button" onclick="updateQty(&#39;whole-milk&#39;, 1)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Add</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Milk 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="house-oat-milk" data-item-name="House Oat Milk" data-item-price="6.00" data-item-unit="750ml glass" class="h-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded-sm bg-light-surface-container overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAf79OXKU5_IRVOtfFrtcqNBwrZKuvxXEnQB4xUY4a_6rgxIZbFqv8xdRrkvuV5RY5ljwSrZfnw7to61i85mk4xKSuqN7yPv0dooo33VsX8L2XmE6U11vBlrwGrMvLM5pt3Srh3_9yAXWUmfoZZCCqqeMr_BuvUbBmZJXA6B6Iv3LzMIIdPxoiCAp4UwVRaW2wJ4wPpHMcvWYedZzmuupGsjPix6AEwEhiW9Vm9MI4PmabV" alt="Glass bottle of creamy house-made oat milk" class="w-full h-full object-cover" data-stitch-original-src="86c4a8fcec7cc1a8===../../images/milk_oat.jpg">
+              </div>
+              <header class="flex flex-col gap-0.5">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">House Oat Milk</h3>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">750ml glass</p>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Rolled oats, pinch of sea salt.</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$6.00</span>
+              <div class="item-control" data-item-id="house-oat-milk">
+                <button type="button" onclick="updateQty(&#39;house-oat-milk&#39;, 1)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Add</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Milk 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="roasted-almond-milk" data-item-name="Almond Milk" data-item-price="6.75" data-item-unit="750ml glass" class="h-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded-sm bg-light-surface-container overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD384tu7k9iSsONtoORLSoCVAbREzH9_k1udsWTRjsylRcBLpmV27CRMRAhTMNv_QPcyBTtRZSb-KKtahyfX9ujr7zuNB_Tv1Iv9RMOh0uxwJ7FFqndv_F-6TH68BDRJF-0XcK1PYmuCsoFnvW47g__N9U7qDoMJym7ieDq7L2pLnurhQB2WY7T4BX1BF8lvmsyoJcx5vbnE5aCzyK93UP662mjPwvDcd4W1s9sFpG0bMrzuv1-" alt="Glass bottle of cold-pressed almond milk" class="w-full h-full object-cover" data-stitch-original-src="f0f9f01933e58155===../../images/milk_almond.jpg">
+              </div>
+              <header class="flex flex-col gap-0.5">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Almond Milk</h3>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">750ml glass</p>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Cold-pressed roasted almonds, unsweetened.</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$6.75</span>
+              <div class="item-control" data-item-id="roasted-almond-milk">
+                <button type="button" onclick="updateQty(&#39;roasted-almond-milk&#39;, 1)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Add</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 3: COFFEE -->
+      <section id="section-coffee" data-category="coffee" class="menu-section flex flex-col gap-gutter-md">
+        <header class="flex items-baseline justify-between border-b border-light-outline-variant pb-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Coffee</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3 brews</span>
+        </header>
+
+        <div class="grid grid-cols-2 items-stretch gap-gutter-md">
+          <!-- Coffee 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="hearth-espresso" data-item-name="Hearth Espresso" data-item-price="4.25" data-item-unit="3oz double" class="h-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded-sm bg-light-surface-container overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQMIcNnnkptdJjZmdKKMKudbARrjvCaEpUmgM6IBDk3BSJBh0RCGGsmX2mC59-nMYcpCGnsfmqnd5fYItAoQlNszculFkELcT3SrJM8zAs1oIQWzj4kH0uVD7n2Avo-0u8xAj7AynmR6QgF2eqMkuEcgShxVdNttLI61p_YeSMA2NGdkCBwKRbGIJudKEuzfseTCqQmk_HFIamLQ9D-w9jNj1FTIle7Odn3NGy-i3_kR4sVGVWETDf7Ks" alt="Double espresso in a terracotta ceramic cup" class="w-full h-full object-cover" data-stitch-original-src="ca5da8e16aee5c4a===../../images/coffee_espresso.jpg">
+              </div>
+              <header class="flex flex-col gap-0.5">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Hearth Espresso</h3>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">3oz double</p>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Dark cocoa, toasted hazelnut finish.</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$4.25</span>
+              <div class="item-control" data-item-id="hearth-espresso">
+                <button type="button" onclick="updateQty(&#39;hearth-espresso&#39;, 1)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Add</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Coffee 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="filter-pourover" data-item-name="Single-Origin Drip" data-item-price="4.75" data-item-unit="12oz hot" class="h-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded-sm bg-light-surface-container overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZ2rUMJNd3dO5iRR432Vl1v28RmnOVvq-dUeOuLtsex0585KCe9LkUJHBTWFAcCVzzmZhp1IDq-9YLviRFDYOKDlDLYC_M68-ZgVqScePcuMzcW7cjedKplsfLDAFq-0YxqpDrcJTfbVjabBtR-PEMpLhT69MDV_rrSLKC2TdLfK0ygtoXEmX667OQifGJ4T8PS0DwWvvyywMUJLCYbyhL555q1wzVAgdfG9Al7i509lphH6V2alAPaw" alt="Glass carafe of fresh pour-over coffee" class="w-full h-full object-cover" data-stitch-original-src="b17593f2977e58c1===../../images/coffee_pourover.jpg">
+              </div>
+              <header class="flex flex-col gap-0.5">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Single-Origin Drip</h3>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">12oz hot</p>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Washed Ethiopian, bergamot and honey.</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$4.75</span>
+              <div class="item-control" data-item-id="filter-pourover">
+                <button type="button" onclick="updateQty(&#39;filter-pourover&#39;, 1)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Add</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Coffee 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="cold-brew-bottle" data-item-name="Cold Brew Bottle" data-item-price="7.25" data-item-unit="500ml glass" class="h-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded-sm bg-light-surface-container overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsSKgT6eFuKYHJUG5FT1Znvs36S-BXnmutsOd6zMr5C_ybMYMBcgu1TF4_yZUeUc3dlCLlETcfGM0RKufBH-RLKNsJOEfKVMCRrfT7F09ZaTiSQ3hSsZLC6nF_h8LBGfoU3TbY5V1fQqCSNlyzzIZo4DL3HY8jiCoBa2sg7sAMVJN9f5-0SvuPDN7xTOfSN6nsPVLia0py_FPNNXYtURxSVGq-N7lSe6ZYViS7qm4KfRrhG2DY8wInoTk" alt="Chilled glass bottle of dark cold brew coffee" class="w-full h-full object-cover" data-stitch-original-src="f41b24ea1668cf20===../../images/coffee_coldbrew.jpg">
+              </div>
+              <header class="flex flex-col gap-0.5">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Cold Brew Bottle</h3>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">500ml glass</p>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">18-hour steep, caramel and molasses.</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$7.25</span>
+              <div class="item-control" data-item-id="cold-brew-bottle">
+                <button type="button" onclick="updateQty(&#39;cold-brew-bottle&#39;, 1)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Add</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 4: SHOP CONTACT -->
+      <section id="shop-contact" class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+        <header class="flex items-baseline justify-between">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Shop Contact</h2>
+          <span class="font-body text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Counter Pickup</span>
+        </header>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-sm border border-light-outline-variant bg-light-surface-container-low p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[18px] text-light-primary mt-0.5 shrink-0" aria-hidden="true">storefront</span>
+              <div class="flex flex-col">
+                <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Hearth &amp; Crumb Bakery</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">418 Valencia St, San Francisco, CA 94103</span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[18px] text-light-primary mt-0.5 shrink-0" aria-hidden="true">schedule</span>
+              <div class="flex flex-col">
+                <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Opening Hours</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Mon–Sun · 7:00 AM – 4:00 PM</span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[18px] text-light-primary mt-0.5 shrink-0" aria-hidden="true">call</span>
+              <div class="flex flex-col">
+                <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Phone</span>
+                <a href="tel:+14155550194" class="font-mono text-mono-sm text-light-primary hover:underline tabular-nums" data-design-text-token="mono-sm">(415) 555-0194</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[18px] text-light-primary mt-0.5 shrink-0" aria-hidden="true">mail</span>
+              <div class="flex flex-col">
+                <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Email</span>
+                <a href="mailto:hello@hearthandcrumb.com" class="font-body text-body-md text-light-primary hover:underline" data-design-text-token="body-md">hello@hearthandcrumb.com</a>
+              </div>
+            </div>
+          </div>
+
+          <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Same-day loaf holds until 2:00 PM.</span>
+            <button id="copy-address-btn" type="button" onclick="copyAddress()" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-[15px] text-light-primary" aria-hidden="true">content_copy</span>
+              <span id="copy-address-label" class="font-body text-label-sm" data-design-text-token="label-sm">Copy address</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom Bag Bar -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-light-surface border-t border-light-outline-variant px-page-margin py-gutter-md">
+      <button id="sticky-bag-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full flex items-center justify-between px-4 py-3 rounded-sm bg-light-surface-container-high text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+          <span id="sticky-bag-count" class="font-body text-label-lg" data-design-text-token="label-lg">Bag is empty</span>
+        </div>
+        <span id="sticky-bag-total" class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">$0.00</span>
+      </button>
+    </div>
+
+    <!-- Slide-up Order Bag Drawer -->
+    <div id="bag-drawer" hidden class="fixed inset-0 z-40 flex flex-col justify-end bg-light-on-surface/40">
+      <div class="w-full max-w-md mx-auto bg-light-surface border-t border-light-outline-variant rounded-t-md p-page-margin flex flex-col gap-gutter-lg max-h-[724px]" data-stitch-vh="max-h-[724px]===max-h-[82vh]">
+        <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+          <div class="flex flex-col">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Your Pickup Bag</h2>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">418 Valencia St counter pickup</span>
+          </div>
+          <button id="close-bag-btn" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Close bag" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <div id="bag-items-container" class="flex flex-col gap-gutter-md overflow-y-auto pr-1">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div id="bag-pickup-slot" class="flex flex-col gap-gutter-xs border-t border-light-outline-variant pt-gutter-md">
+          <span class="font-body text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Pickup Window</span>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" onclick="selectSlot(this, &#39;8:00 AM&#39;)" class="slot-btn px-2 py-1.5 rounded-sm border border-light-primary bg-light-surface-container-low text-light-primary font-mono text-mono-sm tabular-nums">8:00 AM</button>
+            <button type="button" onclick="selectSlot(this, &#39;9:00 AM&#39;)" class="slot-btn px-2 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm tabular-nums">9:00 AM</button>
+            <button type="button" onclick="selectSlot(this, &#39;10:30 AM&#39;)" class="slot-btn px-2 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm tabular-nums">10:30 AM</button>
+          </div>
+        </div>
+
+        <footer class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Subtotal</span>
+            <span id="drawer-subtotal" class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$0.00</span>
+          </div>
+          <div id="order-confirmed-msg" hidden class="p-gutter-md rounded-sm border border-light-primary bg-light-surface-container-low text-light-on-surface font-body text-body-md">
+            Order reserved for <span id="confirmed-slot" class="font-mono text-mono-sm">8:00 AM</span> pickup at 418 Valencia St.
+          </div>
+          <button id="place-order-btn" type="button" onclick="placeOrder()" class="w-full py-3 px-4 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change font-body text-label-lg">
+            Place pickup order
+          </button>
+        </footer>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const catalog = {};
+    document.querySelectorAll('article[data-item-id]').forEach((el) => {
+      catalog[el.dataset.itemId] = {
+        id: el.dataset.itemId,
+        name: el.dataset.itemName,
+        price: parseFloat(el.dataset.itemPrice),
+        unit: el.dataset.itemUnit,
+        qty: 0
+      };
+    });
+
+    let selectedSlot = '8:00 AM';
+
+    function updateQty(id, delta) {
+      if (!catalog[id]) return;
+      catalog[id].qty = Math.max(0, catalog[id].qty + delta);
+      document.getElementById('order-confirmed-msg').hidden = true;
+      renderControls(id);
+      renderBagSummary();
+      renderDrawer();
+    }
+
+    function renderControls(id) {
+      const container = document.querySelector('.item-control[data-item-id="' + id + '"]');
+      if (!container) return;
+      const qty = catalog[id].qty;
+      if (qty === 0) {
+        container.innerHTML = `
+          <button type="button" onclick="updateQty('${id}', 1)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+            <span class="font-body text-label-sm" data-design-text-token="label-sm">Add</span>
+          </button>
+        `;
+      } else {
+        container.innerHTML = `
+          <div class="inline-flex items-center gap-1.5 px-1.5 py-0.5 rounded-full bg-light-primary text-light-on-primary">
+            <button type="button" aria-label="Decrease quantity" onclick="updateQty('${id}', -1)" class="w-5 h-5 flex items-center justify-center rounded-full hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">remove</span>
+            </button>
+            <span class="font-mono text-mono-sm tabular-nums min-w-[14px] text-center">${qty}</span>
+            <button type="button" aria-label="Increase quantity" onclick="updateQty('${id}', 1)" class="w-5 h-5 flex items-center justify-center rounded-full hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">add</span>
+            </button>
+          </div>
+        `;
+      }
+    }
+
+    function renderBagSummary() {
+      let count = 0;
+      let total = 0;
+      Object.values(catalog).forEach((item) => {
+        count += item.qty;
+        total += item.qty * item.price;
+      });
+
+      const badge = document.getElementById('header-bag-badge');
+      const stickyBtn = document.getElementById('sticky-bag-btn');
+      const stickyCount = document.getElementById('sticky-bag-count');
+      const stickyTotal = document.getElementById('sticky-bag-total');
+
+      if (count > 0) {
+        badge.textContent = count;
+        badge.classList.remove('hidden');
+        stickyCount.textContent = `View bag (${count} ${count === 1 ? 'item' : 'items'})`;
+        stickyTotal.textContent = `$${total.toFixed(2)}`;
+        stickyBtn.className = 'w-full flex items-center justify-between px-4 py-3 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change';
+      } else {
+        badge.classList.add('hidden');
+        stickyCount.textContent = 'Bag is empty';
+        stickyTotal.textContent = '$0.00';
+        stickyBtn.className = 'w-full flex items-center justify-between px-4 py-3 rounded-sm bg-light-surface-container-high text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change';
+      }
+    }
+
+    function renderDrawer() {
+      const container = document.getElementById('bag-items-container');
+      const subtotalEl = document.getElementById('drawer-subtotal');
+      const placeBtn = document.getElementById('place-order-btn');
+      const items = Object.values(catalog).filter((i) => i.qty > 0);
+      let total = 0;
+
+      if (items.length === 0) {
+        container.innerHTML = `<p class="font-body text-body-md text-light-on-surface-variant py-4">Your bag is empty. Add loaves, milks, or coffee from the menu.</p>`;
+        subtotalEl.textContent = '$0.00';
+        placeBtn.disabled = true;
+        placeBtn.classList.add('opacity-50', 'cursor-not-allowed');
+        return;
+      }
+
+      placeBtn.disabled = false;
+      placeBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+
+      container.innerHTML = items.map((item) => {
+        const lineTotal = item.qty * item.price;
+        total += lineTotal;
+        return `
+          <div class="flex items-center justify-between gap-gutter-md py-gutter-sm border-b border-light-outline-variant">
+            <div class="flex flex-col">
+              <span class="font-body text-title-md text-light-on-surface">${item.name}</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">${item.unit} · $${item.price.toFixed(2)}</span>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <div class="inline-flex items-center gap-1.5 px-1.5 py-0.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest">
+                <button type="button" aria-label="Decrease ${item.name}" onclick="updateQty('${item.id}', -1)" class="w-5 h-5 flex items-center justify-center text-light-on-surface">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">remove</span>
+                </button>
+                <span class="font-mono text-mono-sm tabular-nums min-w-[14px] text-center">${item.qty}</span>
+                <button type="button" aria-label="Increase ${item.name}" onclick="updateQty('${item.id}', 1)" class="w-5 h-5 flex items-center justify-center text-light-on-surface">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">add</span>
+                </button>
+              </div>
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface min-w-[52px] text-right">$${lineTotal.toFixed(2)}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      subtotalEl.textContent = `$${total.toFixed(2)}`;
+    }
+
+    function openDrawer() {
+      renderDrawer();
+      document.getElementById('bag-drawer').hidden = false;
+    }
+
+    function closeDrawer() {
+      document.getElementById('bag-drawer').hidden = true;
+    }
+
+    function selectSlot(btn, slot) {
+      selectedSlot = slot;
+      document.querySelectorAll('.slot-btn').forEach((b) => {
+        b.className = 'slot-btn px-2 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm tabular-nums';
+      });
+      btn.className = 'slot-btn px-2 py-1.5 rounded-sm border border-light-primary bg-light-surface-container-low text-light-primary font-mono text-mono-sm tabular-nums';
+    }
+
+    function placeOrder() {
+      document.getElementById('confirmed-slot').textContent = selectedSlot;
+      document.getElementById('order-confirmed-msg').hidden = false;
+    }
+
+    function copyAddress() {
+      const label = document.getElementById('copy-address-label');
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText('418 Valencia St, San Francisco, CA 94103');
+        }
+      } catch (e) {}
+      label.textContent = 'Copied';
+      setTimeout(() => { label.textContent = 'Copy address'; }, 1800);
+    }
+
+    document.getElementById('sticky-bag-btn').addEventListener('click', openDrawer);
+    document.getElementById('header-bag-btn').addEventListener('click', openDrawer);
+    document.getElementById('close-bag-btn').addEventListener('click', closeDrawer);
+
+    document.querySelectorAll('.menu-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const filter = tab.dataset.filter;
+        document.querySelectorAll('.menu-tab').forEach((t) => {
+          const isSelected = t === tab;
+          t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          t.setAttribute('tabindex', isSelected ? '0' : '-1');
+          if (isSelected) {
+            t.className = 'menu-tab inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change shrink-0';
+          } else {
+            t.className = 'menu-tab inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change shrink-0';
+          }
+        });
+
+        document.querySelectorAll('.menu-section').forEach((sec) => {
+          if (filter === 'all' || sec.dataset.category === filter) {
+            sec.hidden = false;
+          } else {
+            sec.hidden = true;
+          }
+        });
+      });
+    });
+
+    renderBagSummary();
+  </script>
+
+
+</body></html>
